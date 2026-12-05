@@ -1,5 +1,5 @@
 # 🤟 Indian Sign Language (ISL) Recognition with Deep Learning
-
+[![Please find the model weights on hugging face.]]
 [![Live Demo](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-yellow)](https://huggingface.co/spaces/Blaze937/sign_language_recognition)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)

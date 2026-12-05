@@ -2,7 +2,7 @@
 [![Live Demo](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-yellow)](https://huggingface.co/spaces/Blaze937/sign_language_recognition)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-Please find the model weights on hugging face.
+> **Note:** Please find the model weights on [Hugging Face](https://huggingface.co/spaces/Blaze937/sign_language_recognition).
 An end-to-end computer vision pipeline for classifying **35 Indian Sign Language (ISL) gestures** (`1–9` and `A–Z`) from grayscale hand images, deployed as a real-time interactive web app on Hugging Face Spaces.
 
 🔗 **Try the Live Demo:** [huggingface.co/spaces/Blaze937/sign_language_recognition](https://huggingface.co/spaces/Blaze937/sign_language_recognition)

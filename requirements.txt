@@ -1,0 +1,5 @@
+spaces
+tensorflow-cpu
+gradio
+numpy
+pillow
